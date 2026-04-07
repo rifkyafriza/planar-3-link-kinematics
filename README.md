@@ -27,7 +27,14 @@ The script will:
 1. Initialize the arm parameters (link lengths).
 2. Ask the arm to reach a specific $(x, y)$ target at a certain orientation.
 3. Compute and display the two mathematical solutions (up & down elbows).
-4. Launch a matplotlib window to visually demonstrate the configurations. Close the first window to see the second solution.
+4. Save the resulting plots to `solution1.png` and `solution2.png`.
+
+### Visualization Output
+**Solution 1 (Elbow Up):**
+![Solution 1](solution1.png)
+
+**Solution 2 (Elbow Down):**
+![Solution 2](solution2.png)
 
 ## Files
 - `kinematics.py`: Contains the `Planar3LinkArm` class with all the math logic.

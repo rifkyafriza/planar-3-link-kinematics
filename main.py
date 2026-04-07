@@ -27,13 +27,13 @@ def main():
         print(f"  Theta 2: {math.degrees(sol[1]):.2f} degrees")
         print(f"  Theta 3: {math.degrees(sol[2]):.2f} degrees")
 
-    print("\nVisualizing Solution 1 ... Close the plot window to see Solution 2.")
+    print("\nVisualizing Solution 1 ... Saving to solution1.png")
     # Plot first solution
-    arm.plot_arm(solutions[0], target=(target_x, target_y, target_phi))
+    arm.plot_arm(solutions[0], target=(target_x, target_y, target_phi), save_path="solution1.png")
 
-    print("Visualizing Solution 2 ... Close the plot window to finish.")
+    print("Visualizing Solution 2 ... Saving to solution2.png")
     # Plot second solution
-    arm.plot_arm(solutions[1], target=(target_x, target_y, target_phi))
+    arm.plot_arm(solutions[1], target=(target_x, target_y, target_phi), save_path="solution2.png")
 
 if __name__ == "__main__":
     main()

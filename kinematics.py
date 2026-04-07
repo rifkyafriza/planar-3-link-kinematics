@@ -85,7 +85,7 @@ class Planar3LinkArm:
             (wrap(theta1_down), wrap(theta2_down), wrap(theta3_down))
         ]
 
-    def plot_arm(self, thetas, target=None):
+    def plot_arm(self, thetas, target=None, save_path=None):
         """
         Plots the arm configuration given joint angles.
         """
@@ -120,7 +120,12 @@ class Planar3LinkArm:
         plt.ylabel("Y")
         plt.legend()
         plt.gca().set_aspect('equal', adjustable='box')
-        plt.show()
+        
+        if save_path:
+            plt.savefig(save_path)
+            print(f"Saved plot to {save_path}")
+        else:
+            plt.show()
 
 if __name__ == "__main__":
     # Example usage
